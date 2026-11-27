@@ -1,4 +1,4 @@
-# Organelle proteomics reveals coronavirus-induced remodeling of cellular organelles
+# Spatial proteomics resolves virus-host interaction at sub-organelle resolution
 
 This repository contains the Python scripts used to generate the analyses and figures associated with the manuscript:
 
